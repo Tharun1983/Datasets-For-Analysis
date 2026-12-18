@@ -1,0 +1,101 @@
+Student ID,Student Name,Gender,Email,Phone,Course,City,Admission Date,Fee Status,Payment Mode
+ADM1001,Nikhil  Ali,Female,nikhil.ali100@example.edu,9853089814,BBA,Belagavi,13-06-2026 00:00,Paid,Card
+ADM1002,Diya Menon,Male,diya.menon101@example.edu,9995663702,B.Sc Computer Science,Hubballi,16-06-2026 00:00,Scholarship,Net Banking
+ADM1003,  RAHUL  Pillai  ,Male,rahul.pillai102@example.edu,9802479692,BCA,Kalaburagi,24-07-2026 00:00,Paid,Net Banking
+ADM1004,Pooja Hegde,Male,pooja.hegde103@example.edu,9475499200,BCA,Dharwad,17-06-2026 00:00,Paid,Card
+ADM1005,Pranav Bhat,Male,pranav.bhat104@example.edu,9251366812,BCA,,19-07-2026 00:00,Paid,UPI
+ADM1006,Bhavana Hegde,F,bhavana.hegde105@example.edu,9859714543,B.Com,Belagavi,05-07-2026 00:00,Scholarship,Cash
+ADM1007,Jaya Shetty,Female,jaya.shetty106@example.edu,9471898459,BA,Kalaburagi,27-06-2026 00:00,Paid,Net Banking
+ADM1008, Harish Rao,Male,harish.rao107@example.edu,9487549057,B.Com,Belagavi,12-06-2026 00:00,Pending,Bank Transfer
+ADM1009, Kiran Das,Male,priya@@example.edu,9282488449,B.Com,Dharwad,06-07-2026 00:00,Paid,Card
+ADM1010,Isha  Gowda,Female,isha.gowda109@example.edu,9782856350,BCA,Belagavi,17-06-2026 00:00,Partially Paid,UPI
+ADM1011,Jaya Hegde,Male,jaya.hegde110@example.edu,9405764635,BA,Mysuru,08-07-2026 00:00,Paid,Card
+ADM1012,Varun Ali,Male,varun.ali111@example.edu,+91 9695144266,BA,Mysuru,01-06-2026 00:00,Pending,Card
+ADM1013,Farhan Naidu,Male,farhan.naidu112@example.edu,9204256811,BCA,Udupi,,Paid,Net Banking
+ADM1014,Bhavana Menon,Female,bhavana.menon113@example.edu,9896865428,BCA,Kalaburagi,13-06-2026 00:00,Paid,Cash
+ADM1015,Sanjay Joshi,Female,sanjay.joshi114@example.edu,9987242070,bca,Shivamogga,03-06-2026 00:00,Paid,UPI
+ADM1016,Deepa Shetty,Female,deepa.shetty115@example.edu,9596464907,BA,Dharwad,07-06-2026 00:00,Paid,Card
+ADM1017,Aarav Ali,Female,aarav.ali116@example.edu,9273211631,BBA,Udupi,30-06-2026 00:00,Paid,Net Banking
+ADM1018,Pooja Reddy,Male,pooja.reddy117@example.edu,9646953072,B.Com,B'lore,07-07-2026 00:00,Pending,Cash
+ADM1019,Kavya Naidu,Male,kavya.naidu118@example.edu,9760966225,BA,Mysuru,16-06-2026 00:00,Paid,Card
+ADM1020,Arjun  Patil,Male,arjun.patil119@example.edu,9530137822,BCA,Shivamogga,14-Jun-26,Paid,Bank Transfer
+ADM1008,Harish Rao,Male,harish.rao107@example.edu,9487549057,B.Com,Belagavi,12-06-2026 00:00,Pending,Bank Transfer
+ADM1022,Deepa Iyer,Female,deepa.iyer121@example.edu,9680206136,B.Com,Mysuru,06-07-2026 00:00,Pending,Net Banking
+ADM1023,Gagan Bhat,Male,gagan.bhat122@example.edu,9323866269,B.Sc Computer Science,Mangaluru,11-06-2026 00:00,Paid,Cash
+ADM1024,Rahul Gowda,Male,rahul.gowda123@example.edu,9508025346,B.Sc Computer Science,Shivamogga,05-06-2026 00:00,paid,UPI
+ADM1025,Pranav Shetty,Male,pranav.shetty124@example.edu,9150380246,BA,Dharwad,05-07-2026 00:00,Paid,UPI
+ADM1026,Farhan Pillai,Male,farhan.pillai125@example.edu,9621897760,BBA,Udupi,05-07-2026 00:00,Paid,Card
+ADM1027,Kavya Menon,Male,kavya.menon126@example.edu,9488304223,B.Sc Computer Science,Belagavi,22-07-2026 00:00,Pending,Google Pay
+ADM1028,Kiran Naidu,Female,kiran.naidu127@example.edu,9697116027,B.Com,Mangaluru,17-07-2026 00:00,Paid,Card
+ADM1029,Nikhil Nair,Male,nikhil.nair128@example.edu,9920669232,B.Sc Computer Science,Dharwad,18-06-2026 00:00,,UPI
+ADM1030,Ananya  Bhat,Female,ananya.bhat129@example.edu,9595644961,BA,Bengaluru,19-07-2026 00:00,Paid,Cash
+ADM1031,Zoya Patil,Female,zoya.patil130@example.edu,9218990227,B.Com,Mangaluru,20-06-2026 00:00,Pending,
+ADM1032,Meera Iyer,Female,meera.iyer131@example.edu,9394525670,BA,Bengaluru,24-07-2026 00:00,Paid,UPI
+ADM1033,Rahul Patil,Male,rahul.patil132@example.edu,9191628886,B.Com,Udupi,22-06-2026 00:00,Pending,Cash
+ADM1034,Rahul Rao,Female,,9896936845,B.Com,Bengaluru,23-07-2026 00:00,Pending,Net Banking
+ADM1035,Rahul Rao,Male,rahul.rao134@example.edu,9556960303,BCA,Udupi,02-06-2026 00:00,Paid,UPI
+ADM1036,Bhavana Naidu,Male,bhavana.naidu135@example.edu,9953002755,B.Com,Hubballi,02-06-2026 00:00,Pending,Net Banking
+ADM1037,Harish Pillai,Male,harish.pillai136@example.edu,,B.Sc Computer Science,Hubballi,22-06-2026 00:00,Pending,Card
+ADM1038,Manoj Gowda,Male,manoj.gowda137@example.edu,9378000383,B.Com,Tumakuru,03-07-2026 00:00,Pending,Cash
+ADM1039,Irfan Kulkarni,Male,irfan.kulkarni138@example.edu,9521179113,BA,Tumakuru,22-06-2026 00:00,Paid,
+ADM1040,Ananya Shetty,Female,ananya.shetty139@example.edu,9837603196,B.C.A.,Mangaluru,20-07-2026 00:00,Pending,Card
+ADM1041,Zoya Bhat,Male,zoya.bhat140@example.edu,9874933095,B.Sc Computer Science,Shivamogga,18-07-2026 00:00,Paid,Card
+ADM1042,Ananya Kumar,Male,ananya.kumar141@example.edu,9630605131,B.Com,Tumakuru,02-06-2026 00:00,Scholarship,Bank Transfer
+ADM1043,Sneha Rao,Female,sneha.rao142@example.edu,9792258814,B.Com,Bangalore,03-07-2026 00:00,Pending,UPI
+ADM1044,Pooja Ali,Female,pooja.ali143@example.edu,9231779504,B.Sc Computer Science,Udupi,15-07-2026 00:00,Paid,Net Banking
+ADM1045,Gagan Gowda,Female,gagan.gowda144@example.edu,9695796275,B.Com,Bengaluru,17-07-2026 00:00,Paid,Bank Transfer
+ADM1046,Aarav Kulkarni,Female,aarav.kulkarni145@example.edu,9277129269,BA,Tumakuru,06-07-2026,Paid,Bank Transfer
+ADM1047,Sneha Verma,Male,sneha.verma146@example.edu,9146513833,BA,Udupi,18-06-2026 00:00,Paid,Cash
+ADM1032,Meera Iyer,Female,meera.iyer131@example.edu,9394525670,BA,Bengaluru,24-07-2026 00:00,Paid,UPI
+ADM1049,Akash Naidu,Male,akash.naidu148@example.edu,9511780293,B.Com,Mangaluru,18-07-2026 00:00,Pending,Card
+ADM1050,Farhan Hegde,Male,farhan.hegde149@example.edu,9770496993,BA,Tumakuru,04-06-2026 00:00,PENDING,Net Banking
+ADM1051,Ananya Khan,Male,ananya.khan150@example.edu,9401549378,BA,Kalaburagi,10-06-2026 00:00,Pending,UPI
+ADM1052,,Female,harish.hegde151@example.edu,9539480992,BA,Udupi,01-07-2026 00:00,Scholarship,Cash
+ADM1053,Arjun Khan,Male,arjun.khan152@example.edu,9172972564,B.Sc Computer Science,Belagavi,28-06-2026 00:00,Partially Paid,UPI
+ADM1054,Lakshmi Ali,Male,lakshmi.ali153@example.edu,9889960427,BCA,Dharwad,06-06-2026 00:00,Partially Paid,Card
+ADM1055,Bhavana Iyer,Female,bhavana.iyer154@example.edu,9732962170,B.Sc Computer Science,Udupi,24-07-2026 00:00,Partially Paid,UPI 
+ADM1056,Pooja Ali,Male,pooja.ali155@example.edu,9833968733,B.Sc Computer Science,Tumakuru,22-07-2026 00:00,Partially Paid,Bank Transfer
+ADM1057,Jaya Das,Female,jaya.das156@example.edu,9607928596,BCA,Tumakuru,14-06-2026 00:00,Pending,Bank Transfer
+ADM1058,Lakshmi Gowda,female,l akshmi.gowda157@example.edu,9854175632,BCA,Udupi,17-06-2026 00:00,Pending,
+ADM1059,Meera Ali,Male,meera.ali158@example.edu,,B.Com,Tumakuru,18-07-2026 00:00,Partially Paid,Card
+ADM1060,Varun Reddy,Female,varun.reddy159@example.edu,9506120972,B.Com,Mysuru,01-07-2026 00:00,Paid,UPI
+ADM1061,kavya sharma,Male,kavya.sharma160@example.edu,9160500898,B.Sc Computer Science,Hubballi,08-06-2026 00:00,Pending,UPI
+ADM1062,Deepa Kulkarni,Male,deepa.kulkarni161@example.edu,9472507792,B.Sc Computer Science,Udupi,01-07-2026 00:00,Paid,Bank Transfer
+ADM1063,Riya Bhat,Female,riya.bhat162@example.edu,9525810992,BCA,Belagavi,14-07-2026 00:00,Partially Paid,Bank Transfer
+ADM1064,Aarav Hegde,Male,aarav.hegde163@example.edu,9408421531,BSc Computer Science,Mangaluru,21-06-2026 00:00,Paid,Net Banking
+ADM1065,Gagan Kumar,Male,gagan.kumar164@example.edu,9226285384,B.Sc Computer Science,Dharwad,30-06-2026 00:00,Paid,Cash
+ADM1066,Akash Verma,Male,akash.verma165@example.edu,9707569392,B.Com,Bengaluru,09-06-2026 00:00,Pending,Card
+ADM1067,Charan Gowda,Male,charan.gowda166@example.edu,9188833346,BCA,Mysore,17-06-2026 00:00,Paid,UPI
+ADM1068,Rahul Nair,Male,rahul.nair167@example.edu,9637071093,B.Com,Belagavi,07-07-2026 00:00,Paid,UPI
+ADM1069,Rahul Patil,Male,rahul.patil168@example.edu,9117540132,BA,Hubballi,15-06-2026 00:00,Paid,UPI
+ADM1070,Riya Sharma,Female,riya.sharma169@example.edu,9445631264,BBA,Tumakuru,31/02/2026,Paid,Card
+ADM1071,Isha Iyer,Male,isha.iyer170@example.edu,9534032653,B.Sc Computer Science,Mangaluru,26-06-2026 00:00,Pending,
+ADM1072,Sanjay Rao,Male,sanjay.rao171@example.edu,9573547695,BBA,Mangaluru,09-07-2026 00:00,Partially Paid,Cash
+ADM1073,Manoj Patil,Male,manoj.patil172@example.edu,9628386395,B.Com,Mysuru,23-06-2026 00:00,Part payment,Card
+ADM1074,Sahana Hegde,Female,sahana.hegde173@example.edu,9401837661,BCA,Udupi,29-06-2026 00:00,Paid,Bank Transfer
+ADM1075,Deepa Bhat,Male,deepa.bhat174@example.edu,9813357992,BBA,Mangaluru,29-06-2026 00:00,Paid,Bank Transfer
+ADM1076,Kiran Bhat,Male,kiran.bhat175@example.edu,9658047551,B.Com,Mangaluru,23-07-2026 00:00,Pending,GPay
+ADM1077,Manoj Patil,Male,manoj.patil176@example.edu,9567606247,BA,Mangaluru,28-06-2026 00:00,Paid,Net Banking
+ADM1078,Aarav Rao,Male,aarav.rao177@example.edu,9131042520,BA,Belagavi,05-06-2026 00:00,Paid,Net Banking
+ADM1079,Farhan Bhat,Male,farhan.bhat178@example.edu,9301863150,BBA,Belagavi,17-06-2026 00:00,Paid,Card
+ADM1053,Arjun Khan,Male,arjun.khan152@example.edu,9172972564,B.Sc Computer Science,Belagavi,28-06-2026 00:00,Partially Paid,UPI
+ADM1081,Deepa Hegde,Female,deepa.hegde180@example.edu,9102057853,BA,Bengaluru,11-06-2026 00:00,Pending,Net Banking
+ADM1082,Aarav Rao,Female,aarav.rao181@example.edu,9136456154,BA,Udupi,10-06-2026 00:00,Paid,Cash
+ADM1083,Sneha Das,Male,sneha.das182@example.edu,12345,B.Com,Mangaluru,10-07-2026 00:00,Paid,UPI
+ADM1084,Manoj Kumar,Female,manoj.kumar183@example.edu,9968483670,BCA,Shivamogga,01-07-2026 00:00,Pending,Net Banking
+ADM1085,Varun Verma,Female,varun.verma184@example.edu,9409399106,BA,Mangaluru,10-06-2026 00:00,Paid,UPI
+ADM1086,Irfan Verma,Male,not_provided,9553484256,B.Com,Udupi,16-06-2026 00:00,Pending,Bank Transfer
+ADM1087,Nikhil Ali,Female,nikhil.ali186@example.edu,9790210681,B.Com,Mysuru,15-07-2026 00:00,Paid,Cash
+ADM1088,Irfan Kumar,Female,irfan.kumar187@example.edu,9872838704,B.Com,Dharwad,26-07-2026 00:00,Paid,Net Banking
+ADM1089,Gagan Patil,Male,gagan.patil188@example.edu,9874132233,B.Sc Computer Science,Kalaburagi,03-07-2026 00:00,Pending,Net Banking
+ADM1090,Meera Verma,Male,meera.verma189@example.edu,9509740154,BA,Mangaluru,14-06-2026 00:00,Paid,Card
+ADM1091,Harish-Ali,Female,harish.ali190@example.edu,9275295820,BCA,Shivamogga,06-07-2026 00:00,Paid,Bank Transfer
+ADM1092,Pooja Kulkarni,Female,pooja.kulkarni191@example.edu,9224102703,B.Sc Computer Science,Udupi,04-06-2026 00:00,Paid,Card
+ADM1093,Rahul Kulkarni,Male,rahul.kulkarni192@example.edu,9550776243,BCA,Mysuru,12-07-2026 00:00,Pending,Card
+ADM1094,Deepa Sharma,,deepa.sharma193@example.edu,9496168040,B.Com,Belagavi,01-06-2026 00:00,Pending,Net Banking
+ADM1095,Akash Sharma,Male,akash.sharma194@example.edu,9273166486,B.Sc Computer Science,Hubballi,25-07-2026 00:00,Pending,Net Banking
+ADM1089,Gagan Patil,Male,gagan.patil188@example.edu,9874132233,B.Sc Computer Science,Kalaburagi,03-07-2026 00:00,Pending,Net Banking
+ADM1097,Deepa Kulkarni,Male,deepa.kulkarni196@example.edu,9367120023,BA,Belagavi,01-06-2026 00:00,Paid,Bank Transfer
+ADM1098,Irfan Rao,Male,irfan.rao197@example.edu,9845765492,,Kalaburagi,18-06-2026 00:00,Paid,Net Banking
+ADM1099,Kavya Shetty,Male,kavya.shetty198@example.edu,9365074748,B.Com,Dharwad,22-07-2026 00:00,Paid,Net Banking
+ADM1100,Gagan Verma,Female,gagan.verma199@example.edu,9102867924,BA,Mangaluru,25-06-2026 00:00,Partially Paid,Card
